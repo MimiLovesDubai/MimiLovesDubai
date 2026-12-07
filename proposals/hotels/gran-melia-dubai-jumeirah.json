@@ -1,67 +1,72 @@
 {
   "slug": "gran-melia-dubai-jumeirah",
   "pdfUrl": "https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_ff3e5a23f27e43738766b3cc37f4b51c.pdf",
-  "hotel": "Gran Meliá Dubai Jumeirah",
-  "shortName": "Gran Meliá Dubai",
-  "date": "November 2026",
+  "hotel": "J1 Hotel, a Gran Meliá Hotel",
+  "shortName": "J1 Hotel",
+  "date": "December 2026",
   "heroArt": "ART_DELFT",
-  "coverTag": "A concept for a new seafront landmark at Port de La Mer: the reflected light of Dutch water meets the light of the Gulf.",
+  "coverTag": "A concept for a new seafront landmark in Jumeirah 1: the reflected light of Dutch water meets the light of the Gulf.",
   "headline": "Where Dutch light meets the Gulf.",
-  "opportunity": "Gran Meliá Dubai Jumeirah opens on the seafront at Port de La Mer with 380 rooms and suites and event space for up to a thousand guests. At that scale, art does its best work as a recognisable signature: a collection guests associate with the hotel, carried through rooms, suites and events. We propose one built on a simple, beautiful parallel: the reflected light of Dutch water and the light of the Gulf.",
+  "opportunity": "J1 Hotel, a Gran Meliá Hotel, brings the Gran Meliá brand to the UAE for the first time: 366 rooms and suites on the Jumeirah 1 seafront, forty of them with private pools, and rooftop wellness overlooking the Gulf and the Dubai skyline. At that scale, art does its best work as a recognisable signature: a collection guests associate with the hotel, carried through rooms, suites and public spaces. We propose one built on a simple, beautiful parallel: the reflected light of Dutch water and the light of the Gulf.",
   "reading": [
     {
       "title": "Water and light",
-      "text": "The sea is the hotel's protagonist; the art can echo it in every space."
+      "text": "The sea is the hotel’s protagonist; the art can echo it in every space."
     },
     {
       "title": "Scale with identity",
-      "text": "380 rooms and suites need one coherent language, not 380 decorations."
+      "text": "366 rooms and suites need one coherent language, not 366 decorations."
     },
     {
-      "title": "Events as a stage",
-      "text": "Screens and walls in the event spaces can carry art that changes per occasion."
+      "title": "Private worlds",
+      "text": "Forty pool suites invite originals that guests live with, not just pass by."
     }
   ],
   "facts": [
     {
       "label": "Location",
-      "value": "Port de La Mer, Jumeirah, directly on the seafront"
+      "value": "Jumeirah 1, within Port de La Mer, directly on the seafront"
     },
     {
       "label": "Brand",
-      "value": "Meliá Hotels International's first Gran Meliá in Dubai"
+      "value": "The first Gran Meliá in the UAE; Meliá Hotels International’s third Dubai property"
     },
     {
       "label": "Scale",
-      "value": "380 rooms and suites; restaurants, bars, pools, spa and event space for up to 1,000 guests"
+      "value": "366 rooms and suites, 40 with private pools; rooftop wellness"
     },
     {
       "label": "Expected opening",
-      "value": "Late 2026, according to the most recent reports"
+      "value": "Q4 2027, as announced"
+    },
+    {
+      "label": "General Manager",
+      "value": "Pedro Neto, as announced"
     }
   ],
   "sources": [
-    "https://www.hospitalitynet.org/announcement/41010162/melia-hotels-international-will-open-the-spectacular-gran-melia-dubai-jumeirah-in-port-de-la-mer",
-    "https://tophotel.news/gran-melia-brand-to-enter-dubai",
-    "https://whatson.ae/?p=286843"
+    "https://www.hospitalitynet.org/announcement/41015224/gran-melia-to-make-uae-debut-with-j1-hotel-in-dubai",
+    "https://www.businesstraveller.com/news/gran-melia-to-make-uae-debut-with-j1-hotel-in-dubai/",
+    "https://hoteldesigns.net/industry-news/gran-melia-to-make-uae-debut-in-dubai/",
+    "https://www.zawya.com/en/business/first-gran-melia-in-uae-to-open-as-j1-hotel-in-dubai-q4-2027-1027922"
   ],
   "concept": {
     "title": "Two Waters",
     "subtitle": "Dutch light meets the Gulf",
     "art": "ART_CANAL",
-    "statement": "Two Waters connects the canals of Amsterdam with the Gulf coast outside the hotel's windows. Reflections, horizons and the gold of evening light run through every piece, from a signature pair at the arrival to a numbered room series and Living Paintings that can be programmed for events and seasons. A suite collection of originals offers the most exclusive guests a piece of Dutch art they will remember.",
+    "statement": "Two Waters connects the canals of Amsterdam with the Gulf coast outside the hotel’s windows. Reflections, horizons and the gold of evening light run through every piece, from a signature pair at the arrival to a numbered room series and Living Paintings that can be programmed for seasons and occasions. A suite collection of originals offers the most exclusive guests a piece of Dutch art they will remember.",
     "pillars": [
       {
         "title": "Reflections",
         "text": "Water and mirrored light as the common thread in every space."
       },
       {
-        "title": "One collection, 380 rooms",
+        "title": "One collection, 366 rooms",
         "text": "A numbered room series in one palette, produced and certified to a five-star standard."
       },
       {
-        "title": "Programmable art for events",
-        "text": "Living Paintings for event spaces and screens, curated for each occasion."
+        "title": "Art that moves",
+        "text": "Living Paintings for the rooftop and lounges, curated by season and occasion."
       }
     ]
   },
@@ -73,8 +78,8 @@
     },
     {
       "art": "ART_AMSTERDAM",
-      "role": "Event spaces · Living Painting",
-      "text": "Golden-hour light as a moving work for screens and event backdrops."
+      "role": "Rooftop & lounges · Living Painting",
+      "text": "Golden-hour light as a slow-moving work for screens on the rooftop and in the lounges."
     },
     {
       "art": "ART_DELFT",
@@ -90,11 +95,11 @@
   "bespoke": [
     {
       "title": "The Gulf in Delft Blue",
-      "text": "A signature panorama of the Port de La Mer coastline in Gallery Dutch Art's Delft palette: the Gulf half of Two Waters."
+      "text": "A signature panorama of the Jumeirah coastline in Gallery Dutch Art’s Delft palette: the Gulf half of Two Waters."
     },
     {
-      "title": "The Suite Collection",
-      "text": "Curated originals for the suites, each with a certificate of authenticity."
+      "title": "The Pool Suite Collection",
+      "text": "Curated originals for the forty pool suites and the signature suites, each with a certificate of authenticity."
     }
   ],
   "scenes": [
@@ -115,7 +120,7 @@
       "proposal": "Canal Reflections and The Gulf in Delft Blue, as a pair"
     },
     {
-      "space": "Event spaces",
+      "space": "Rooftop & lounges",
       "proposal": "Golden Hour Living Paintings, programmable"
     },
     {
@@ -123,8 +128,8 @@
       "proposal": "Delft Flow series"
     },
     {
-      "space": "Suites",
-      "proposal": "The Suite Collection of originals"
+      "space": "Pool suites",
+      "proposal": "The Pool Suite Collection of originals"
     },
     {
       "space": "Guest rooms",
@@ -146,8 +151,8 @@
       "name": "Suites & Spaces",
       "scope": [
         "Everything in Signature",
-        "The Suite Collection of originals",
-        "Living Paintings for event spaces (annual licence)",
+        "The Pool Suite Collection of originals",
+        "Living Paintings for the rooftop and lounges (annual licence)",
         "A Delft Flow series for the spa and pools"
       ],
       "priceHead": "Quoted after a briefing",
@@ -167,16 +172,16 @@
   ],
   "nextStep": "For the opening season and beyond, we would welcome the chance to walk you through Two Waters and adapt it to your brief and interiors. The concept is a starting point, not a fixed proposal.",
   "email": {
-    "to": "The Gran Meliá Dubai Jumeirah (pre-)opening team via melia.com, or Meliá Hotels International's Middle East development team (via LinkedIn)",
-    "subject": "Two Waters: an art concept for Gran Meliá Dubai Jumeirah",
+    "to": "Pedro Neto, General Manager (named in the announcement): via LinkedIn, or the hotel page on melia.com",
+    "subject": "Two Waters: an art concept for J1 Hotel, a Gran Meliá Hotel",
     "body": [
-      "Dear Gran Meliá Dubai Jumeirah team,",
-      "Congratulations on bringing the first Gran Meliá to Dubai.",
-      "I'm Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by the hotel's seafront setting at Port de La Mer, we prepared a short concept, \"Two Waters\": a collection that connects the reflected light of Dutch canals with the light of the Gulf, with a signature pair at the arrival, a suite collection of originals and Living Paintings that can be programmed for events.",
+      "Dear Mr Neto,",
+      "Congratulations on your appointment and on bringing the first Gran Meliá to the UAE.",
+      "I’m Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by J1 Hotel’s seafront setting in Jumeirah 1, we prepared a short concept, \"Two Waters\": a collection that connects the reflected light of Dutch canals with the light of the Gulf, with a signature pair at the arrival, a collection of originals for the pool suites and Living Paintings for the rooftop and lounges.",
       "You can view the seven-page concept here:\n{{PDF_LINK}}\n\nIt is unsolicited and only a starting point; for the opening season and beyond, we would adapt it entirely to your brief.",
       "Would you be open to a twenty-minute conversation in the coming weeks?",
       "Warm regards,\nMariska Beenen\nGallery Dutch Art · Amsterdam\ngallerydutchart@gmail.com · www.gallerydutchart.nl",
-      "If this isn't relevant, simply reply \"no\" and I won't follow up."
+      "If this isn’t relevant, simply reply \"no\" and I won’t follow up."
     ]
   }
 }
