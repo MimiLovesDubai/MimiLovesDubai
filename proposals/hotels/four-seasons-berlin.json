@@ -1,0 +1,187 @@
+{
+  "slug": "four-seasons-berlin",
+  "pdfUrl": "",
+  "hotel": "Four Seasons Hotel Berlin",
+  "shortName": "Four Seasons Berlin",
+  "date": "December 2026",
+  "heroArt": "ART_DELFT",
+  "coverTag": "A concept for a historic house on Bebelplatz: the quiet light of Dutch interiors, for a hotel reborn in the heart of Berlin.",
+  "headline": "A historic house on Bebelplatz deserves art with a sense of light and place.",
+  "opportunity": "Four Seasons returns to Germany by transforming the Hotel de Rome on Bebelplatz, in the historic heart of Berlin-Mitte. With approximately 140 rooms and suites, a preserved historic façade and new interiors by Humbert & Poyet, the hotel will pair heritage with contemporary design. We see an opportunity for a collection that does the same: the calm, luminous interiors of the Dutch Golden Age, reinterpreted in a contemporary palette, in a city whose museums hold some of the finest Dutch paintings of that era.",
+  "reading": [
+    {
+      "title": "Heritage, renewed",
+      "text": "A preserved façade and new interiors call for art that bridges past and present."
+    },
+    {
+      "title": "Intimate scale",
+      "text": "Around 140 rooms and suites: every piece is seen up close and lived with."
+    },
+    {
+      "title": "Light as the luxury",
+      "text": "Window light, the hallmark of Dutch interiors, suits a house of quiet grandeur."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Location",
+      "value": "Bebelplatz, Berlin-Mitte"
+    },
+    {
+      "label": "The house",
+      "value": "The historic Hotel de Rome, its façade preserved; Four Seasons' return to Germany"
+    },
+    {
+      "label": "Scale",
+      "value": "Approximately 140 rooms and suites, as announced"
+    },
+    {
+      "label": "Team",
+      "value": "Owner Gruppo Statuto; interiors by Humbert & Poyet; General Manager Christian Poda"
+    },
+    {
+      "label": "Expected opening",
+      "value": "Late 2027, as announced"
+    }
+  ],
+  "sources": [
+    "https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-berlin/",
+    "https://www.hospitalitynet.org/announcement/41013704/four-seasons-announces-highly-anticipated-opening-in-germany-with-luxury-hotel-in-berlin",
+    "https://onemileatatime.com/news/four-seasons-berlin/",
+    "https://hoteldesigns.net/2025/four-seasons-announces-its-return-to-germany/"
+  ],
+  "concept": {
+    "title": "Window Light",
+    "subtitle": "The quiet light of Dutch interiors, for Bebelplatz",
+    "art": "ART_HOURGLASS",
+    "statement": "Window Light borrows the defining motif of Dutch Golden Age interiors: daylight falling softly into a room. Signature works for the arrival and the lounge, a numbered room series in Delft blue, ivory and evening gold, and a Living Painting that follows the light over Bebelplatz from morning to evening turn the hotel's heritage into a calm, contemporary collection.",
+    "pillars": [
+      {
+        "title": "Heritage in a modern key",
+        "text": "Golden Age light and Delft blue, used with restraint alongside contemporary interiors."
+      },
+      {
+        "title": "A collection, not decoration",
+        "text": "One coherent series across rooms and suites, numbered and certified."
+      },
+      {
+        "title": "Light through the day",
+        "text": "A Living Painting that shifts from morning to evening, for the lounge or bar."
+      }
+    ]
+  },
+  "collection": [
+    {
+      "art": "ART_HOURGLASS",
+      "role": "Arrival · Signature",
+      "text": "Light gathering and falling: a contemplative statement for the first view of the hotel."
+    },
+    {
+      "art": "ART_DELFT",
+      "role": "Stair & corridors",
+      "text": "A flowing field of cobalt that guides guests through the house."
+    },
+    {
+      "art": "ART_WINDMILL",
+      "role": "Rooms & suites",
+      "text": "A quiet Dutch horizon, the starting point for the numbered room series."
+    },
+    {
+      "art": "ART_PATTERN",
+      "role": "Textiles & details",
+      "text": "A licensed pattern for cushions, menus or stationery, so the collection continues beyond the frame."
+    }
+  ],
+  "bespoke": [
+    {
+      "title": "Light on Bebelplatz",
+      "text": "A signature work of the square and its historic façades, rendered in Gallery Dutch Art's palette of Delft blue, ivory and gold."
+    },
+    {
+      "title": "The Window Series",
+      "text": "A numbered room series of interior light studies, unified in palette and frame."
+    }
+  ],
+  "scenes": [
+    {
+      "scene": "lobby",
+      "art": "ART_HOURGLASS",
+      "caption": "Arrival — signature work, large format"
+    },
+    {
+      "scene": "room",
+      "art": "ART_WINDMILL",
+      "caption": "Guest room — indicative of the room series"
+    }
+  ],
+  "placements": [
+    {
+      "space": "Arrival",
+      "proposal": "The Hourglass of Light, large format"
+    },
+    {
+      "space": "Lounge & bar",
+      "proposal": "Light on Bebelplatz, bespoke, or a Living Painting"
+    },
+    {
+      "space": "Stair & corridors",
+      "proposal": "Delft Flow series"
+    },
+    {
+      "space": "Rooms & suites",
+      "proposal": "The Window Series, numbered"
+    },
+    {
+      "space": "Details",
+      "proposal": "Dutch Heritage Pattern for textiles and stationery"
+    }
+  ],
+  "tiers": [
+    {
+      "name": "Signature",
+      "scope": [
+        "The Hourglass of Light, large-format original for the arrival",
+        "Light on Bebelplatz, a bespoke signature work",
+        "Curation, framing advice and installation plan"
+      ],
+      "priceHead": "Originals from €1,250",
+      "priceNote": "Bespoke commission quoted after a briefing."
+    },
+    {
+      "name": "Public Spaces",
+      "scope": [
+        "Everything in Signature",
+        "Delft Flow series for the stair and corridors",
+        "A Living Painting for the lounge or bar (annual licence)",
+        "Dutch Heritage Pattern licence for textiles or stationery"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "Scope and formats agreed with your design team."
+    },
+    {
+      "name": "Window Light — complete",
+      "scope": [
+        "Everything in Public Spaces",
+        "The Window Series across rooms and suites",
+        "Certificates of authenticity for every work",
+        "Optional signed guest editions for retail"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "The complete collection, planned around your opening."
+    }
+  ],
+  "nextStep": "We would welcome the chance to walk you through Window Light and adapt it to your brief, the interiors by Humbert & Poyet and your opening timeline. The concept is a starting point, not a fixed proposal.",
+  "email": {
+    "to": "Christian Poda, General Manager (named in Four Seasons' announcement): via LinkedIn, or the Four Seasons contact page; alternatively owner Gruppo Statuto",
+    "subject": "Window Light: an art concept for Four Seasons Hotel Berlin",
+    "body": [
+      "Dear Mr Poda,",
+      "Congratulations on your appointment and on bringing Four Seasons back to Germany.",
+      "I'm Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by the transformation of the Hotel de Rome on Bebelplatz, we prepared a short concept, \"Window Light\": signature works for the arrival and lounge, a numbered room series and a Living Painting that follows the light over Bebelplatz, all drawn from the quiet light of Dutch Golden Age interiors.",
+      "You can view the seven-page concept here:\n{{PDF_LINK}}\n\nIt is unsolicited and only a starting point; we would adapt it entirely to your brief and to the interiors.",
+      "Would you be open to a twenty-minute conversation in the coming weeks?",
+      "Warm regards,\nMariska Beenen\nGallery Dutch Art · Amsterdam\ngallerydutchart@gmail.com · www.gallerydutchart.nl",
+      "If this isn't relevant, simply reply \"no\" and I won't follow up."
+    ]
+  }
+}

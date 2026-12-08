@@ -1,0 +1,187 @@
+{
+  "slug": "baccarat-hotel-dubai",
+  "pdfUrl": "",
+  "hotel": "Baccarat Hotel & Residences Dubai",
+  "shortName": "Baccarat Dubai",
+  "date": "December 2026",
+  "heroArt": "ART_TULIP",
+  "coverTag": "A concept for a house of crystal in Downtown Dubai: Dutch light, refracted, in a collection made to catch the eye and hold it.",
+  "headline": "A house of crystal deserves art made of light.",
+  "opportunity": "Baccarat Hotel & Residences Dubai brings the first Baccarat Hotel to the UAE: twin towers in Downtown Dubai designed by Studio Libeskind, interiors by 1508 London, 144 rooms and suites and 49 branded residences. A hotel defined by crystal is, at heart, a hotel defined by light. We propose a collection that meets it there: the light-filled tradition of Dutch painting, refracted into a contemporary language of prisms, gold and deep night.",
+  "reading": [
+    {
+      "title": "Light is the brand",
+      "text": "Crystal is about light; the art can be too, in every space."
+    },
+    {
+      "title": "Hotel and residences",
+      "text": "Guests and residents need a permanent core and pieces that reward return visits."
+    },
+    {
+      "title": "Architecture as statement",
+      "text": "Twin towers by Studio Libeskind call for art with equal confidence at the arrival."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Location",
+      "value": "Downtown Dubai"
+    },
+    {
+      "label": "Brand",
+      "value": "The first Baccarat Hotel in the UAE"
+    },
+    {
+      "label": "Scale",
+      "value": "144 rooms and suites (a third of them suites) and 49 Baccarat residences, as announced"
+    },
+    {
+      "label": "Team",
+      "value": "Architecture by Studio Libeskind; interiors by 1508 London; owner Shamal Holding, developer H&H Development"
+    },
+    {
+      "label": "Expected opening",
+      "value": "2027, according to the most recent reporting (earlier announcements cited 2026)"
+    }
+  ],
+  "sources": [
+    "https://hospitalitydesign.com/news/hotels-resorts/baccarat-hotel-dubai-uae/",
+    "https://gulfnews.com/business/property/shamal-holding-breaks-ground-on-baccarat-hotel--residences-in-dubai-1.100436604",
+    "https://www.hospitalitynet.org/announcement/41010565/shamal-holding-breaks-ground-on-exclusive-baccarat-hotel-and-residences-dubai",
+    "https://gulfnews.com/business/property/uaes-first-baccarat-hotel-to-be-in-downtown-dubai-1.1726468536479"
+  ],
+  "concept": {
+    "title": "Crystal Light",
+    "subtitle": "Dutch light, refracted for Downtown Dubai",
+    "art": "ART_PRISM",
+    "statement": "Crystal Light treats the hotel as a prism. Signature works at the arrival break light into colour; the lounge and bar carry luminous originals on deep night; the rooms hold a numbered series in gold, ivory and cobalt; and a Living Painting follows the evening light over Downtown. Selected works can be offered to residents as limited editions with a certificate of authenticity.",
+    "pillars": [
+      {
+        "title": "Light as the medium",
+        "text": "Every piece is about light: refracted, reflected or gathered."
+      },
+      {
+        "title": "A permanent core",
+        "text": "Signature originals for the arrival, the lounge and the residences' common spaces."
+      },
+      {
+        "title": "Collectable, with provenance",
+        "text": "Numbered works with certificates of authenticity; limited editions for residents."
+      }
+    ]
+  },
+  "collection": [
+    {
+      "art": "ART_PRISM",
+      "role": "Arrival · Signature",
+      "text": "Light breaking into spectrum over Dutch silhouettes: a statement for a house of crystal."
+    },
+    {
+      "art": "ART_HOURGLASS",
+      "role": "Lounge",
+      "text": "Light gathered and falling: a contemplative large-format original."
+    },
+    {
+      "art": "ART_TULIP",
+      "role": "Bar · Evening",
+      "text": "Luminous tulips on deep night, glowing like crystal by candlelight."
+    },
+    {
+      "art": "ART_AMSTERDAM",
+      "role": "Living Painting",
+      "text": "Golden hour as a slow-moving digital work that follows the evening light."
+    }
+  ],
+  "bespoke": [
+    {
+      "title": "Downtown in Crystal Light",
+      "text": "A bespoke signature work of the Downtown skyline, refracted in Gallery Dutch Art's palette of gold, ivory and cobalt."
+    },
+    {
+      "title": "The Residents' Edition",
+      "text": "A limited edition of works for residents, each with a certificate of authenticity."
+    }
+  ],
+  "scenes": [
+    {
+      "scene": "lobby",
+      "art": "ART_PRISM",
+      "caption": "Arrival — signature work, large format"
+    },
+    {
+      "scene": "room",
+      "art": "ART_TULIP",
+      "caption": "Suite — indicative of the room series"
+    }
+  ],
+  "placements": [
+    {
+      "space": "Arrival",
+      "proposal": "Prism of Provenance, large format"
+    },
+    {
+      "space": "Lounge",
+      "proposal": "The Hourglass of Light"
+    },
+    {
+      "space": "Bar",
+      "proposal": "Tulipomania — Nocturne"
+    },
+    {
+      "space": "Residences",
+      "proposal": "Downtown in Crystal Light and the Residents' Edition"
+    },
+    {
+      "space": "Rooms & suites",
+      "proposal": "A numbered room series"
+    }
+  ],
+  "tiers": [
+    {
+      "name": "Signature",
+      "scope": [
+        "Prism of Provenance, large-format original for the arrival",
+        "Downtown in Crystal Light, a bespoke signature work",
+        "Curation, framing advice and installation plan"
+      ],
+      "priceHead": "Originals from €1,250",
+      "priceNote": "Bespoke commission quoted after a briefing."
+    },
+    {
+      "name": "Public Spaces",
+      "scope": [
+        "Everything in Signature",
+        "Originals for the lounge and bar",
+        "A Living Painting for one screen (annual licence)",
+        "Art for the residences' common spaces"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "Scope and formats agreed with your design team."
+    },
+    {
+      "name": "Crystal Light — complete",
+      "scope": [
+        "Everything in Public Spaces",
+        "A numbered room series across rooms and suites",
+        "Certificates of authenticity for every work",
+        "The Residents' Edition"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "The complete collection, planned around your opening."
+    }
+  ],
+  "nextStep": "We would welcome the chance to walk you through Crystal Light and adapt it to your brief, the interiors by 1508 London and your opening timeline. The concept is a starting point, not a fixed proposal.",
+  "email": {
+    "to": "The pre-opening team via Baccarat Hotels (baccarathotels.com); or owner Shamal Holding / developer H&H Development via their websites or LinkedIn (H&H also develops Janu Dubai)",
+    "subject": "Crystal Light: an art concept for Baccarat Hotel & Residences Dubai",
+    "body": [
+      "Dear Baccarat Hotel & Residences Dubai team,",
+      "Congratulations on bringing the first Baccarat Hotel to the UAE.",
+      "I'm Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by a hotel defined by crystal and light, we prepared a short concept, \"Crystal Light\": prismatic signature works at the arrival, luminous originals for the lounge and bar, a numbered room series and a Living Painting that follows the evening light over Downtown.",
+      "You can view the seven-page concept here:\n{{PDF_LINK}}\n\nIt is unsolicited and only a starting point; we would adapt it entirely to your brief and to the interiors.",
+      "Would you be open to a twenty-minute conversation in the coming weeks?",
+      "Warm regards,\nMariska Beenen\nGallery Dutch Art · Amsterdam\ngallerydutchart@gmail.com · www.gallerydutchart.nl",
+      "If this isn't relevant, simply reply \"no\" and I won't follow up."
+    ]
+  }
+}
