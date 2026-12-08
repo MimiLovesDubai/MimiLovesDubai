@@ -11,7 +11,9 @@ pagina's (A4 liggend, huisstijl Obsidian & Champagne) plus een begeleidende e-ma
 | The Encounter, Amsterdam-Noord | North Light | medio 2027 | `proposals/out/the-encounter-amsterdam.*` |
 | Kasteel Gemert (Curio Collection by Hilton) | The Light of Seven Centuries | 2026 | `proposals/out/kasteel-gemert-eindhoven.*` |
 | Janu Dubai (DIFC) | Golden Hours | 2027 | `proposals/out/janu-dubai.*` |
-| Gran Meliá Dubai Jumeirah | Two Waters | eind 2026 | `proposals/out/gran-melia-dubai-jumeirah.*` |
+| J1 Hotel, a Gran Meliá Hotel (Dubai, Jumeirah 1) | Two Waters | Q4 2027 | `proposals/out/gran-melia-dubai-jumeirah.*` |
+| Four Seasons Hotel Berlin (Bebelplatz) | Window Light | eind 2027 | `proposals/out/four-seasons-berlin.*` |
+| Baccarat Hotel & Residences Dubai (Downtown) | Crystal Light | 2027 (eerder 2026 genoemd) | `proposals/out/baccarat-hotel-dubai.*` |
 
 Per hotel: `<slug>.pdf` (het voorstel) en `<slug>-email.md` (aan wie, onderwerp, tekst, bronnen).
 
