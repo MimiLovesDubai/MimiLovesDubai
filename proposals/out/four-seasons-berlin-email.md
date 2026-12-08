@@ -4,7 +4,7 @@
 
 **Verzenden vanaf:** gallerydutchart@gmail.com (nooit vanaf een persoonlijk adres)
 
-**PDF-link:** nog niet geüpload
+**PDF-link:** https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_ef67d3231e9e468d932711674bfcecc7.pdf
 
 **Onderwerp:** Window Light: an art concept for Four Seasons Hotel Berlin
 
@@ -17,7 +17,7 @@ Congratulations on your appointment and on bringing Four Seasons back to Germany
 I'm Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by the transformation of the Hotel de Rome on Bebelplatz, we prepared a short concept, "Window Light": signature works for the arrival and lounge, a numbered room series and a Living Painting that follows the light over Bebelplatz, all drawn from the quiet light of Dutch Golden Age interiors.
 
 You can view the seven-page concept here:
-[link volgt]
+https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_ef67d3231e9e468d932711674bfcecc7.pdf
 
 It is unsolicited and only a starting point; we would adapt it entirely to your brief and to the interiors.
 

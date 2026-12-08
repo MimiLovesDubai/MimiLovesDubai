@@ -4,7 +4,7 @@
 
 **Verzenden vanaf:** gallerydutchart@gmail.com (nooit vanaf een persoonlijk adres)
 
-**PDF-link:** https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_ff3e5a23f27e43738766b3cc37f4b51c.pdf
+**PDF-link:** https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_df9e63d392504770acf4c92d613ca492.pdf
 
 **Onderwerp:** Two Waters: an art concept for J1 Hotel, a Gran Meliá Hotel
 
@@ -17,7 +17,7 @@ Congratulations on your appointment and on bringing the first Gran Meliá to the
 I’m Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by J1 Hotel’s seafront setting in Jumeirah 1, we prepared a short concept, "Two Waters": a collection that connects the reflected light of Dutch canals with the light of the Gulf, with a signature pair at the arrival, a collection of originals for the pool suites and Living Paintings for the rooftop and lounges.
 
 You can view the seven-page concept here:
-https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_ff3e5a23f27e43738766b3cc37f4b51c.pdf
+https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_df9e63d392504770acf4c92d613ca492.pdf
 
 It is unsolicited and only a starting point; for the opening season and beyond, we would adapt it entirely to your brief.
 
