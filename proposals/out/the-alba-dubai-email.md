@@ -4,7 +4,7 @@
 
 **Verzenden vanaf:** gallerydutchart@gmail.com (nooit vanaf een persoonlijk adres)
 
-**PDF-link:** nog niet geüpload
+**PDF-link:** https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_c66561d68840481ab3e79384bc95bd12.pdf
 
 **Onderwerp:** First Light: an art concept for The Alba, Dorchester Collection, Dubai
 
@@ -17,7 +17,7 @@ Congratulations on The Alba, Dorchester Collection's second hotel in Dubai.
 I'm Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by The Alba's flowing architecture on Palm Jumeirah, we prepared a short concept, "First Light": flowing signature works for the arrival, luminous originals for the lounge, bar and spa, a numbered room series and a Living Painting that moves from dawn to dusk.
 
 You can view the seven-page concept here:
-[link volgt]
+https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_c66561d68840481ab3e79384bc95bd12.pdf
 
 It is unsolicited and only a starting point; we would adapt it entirely to your brief and to the interiors.
 

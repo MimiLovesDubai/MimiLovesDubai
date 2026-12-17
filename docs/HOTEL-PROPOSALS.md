@@ -14,6 +14,8 @@ pagina's (A4 liggend, huisstijl Obsidian & Champagne) plus een begeleidende e-ma
 | J1 Hotel, a Gran Meliá Hotel (Dubai, Jumeirah 1) | Two Waters | Q4 2027 | `proposals/out/gran-melia-dubai-jumeirah.*` |
 | Four Seasons Hotel Berlin (Bebelplatz) | Window Light | eind 2027 | `proposals/out/four-seasons-berlin.*` |
 | Baccarat Hotel & Residences Dubai (Downtown) | Crystal Light | 2027 (eerder 2026 genoemd) | `proposals/out/baccarat-hotel-dubai.*` |
+| Mandarin Oriental, Rome (Gardens of Sallust) | The Grand Tour | 2027 (eerder 2026 genoemd) | `proposals/out/mandarin-oriental-rome.*` |
+| The Alba, Dorchester Collection (Dubai, Palm Jumeirah) | First Light | 2028 | `proposals/out/the-alba-dubai.*` |
 
 Per hotel: `<slug>.pdf` (het voorstel) en `<slug>-email.md` (aan wie, onderwerp, tekst, bronnen).
 
