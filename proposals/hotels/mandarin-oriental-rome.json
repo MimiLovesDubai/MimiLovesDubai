@@ -1,0 +1,188 @@
+{
+  "slug": "mandarin-oriental-rome",
+  "pdfUrl": "",
+  "hotel": "Mandarin Oriental, Rome",
+  "shortName": "Mandarin Oriental Rome",
+  "date": "December 2026",
+  "heroArt": "ART_TULIP",
+  "coverTag": "A concept for a garden hideaway near Via Veneto: the golden light Dutch painters once travelled to Rome for, brought back to the Gardens of Sallust.",
+  "headline": "A house of villas and gardens deserves a collection with a sense of journey.",
+  "opportunity": "Mandarin Oriental makes its Rome debut in a group of nineteenth-century villas in the Gardens of Sallust, a few steps from Via Veneto: 108 rooms and suites, more than forty of them with a private garden or terrace. A house of villas and gardens invites a collection that feels gathered rather than decorated. We propose one with a story Rome knows well: in the seventeenth century, many Dutch painters travelled south for the golden light of Italy. Our collection brings that light back, in a contemporary palette.",
+  "reading": [
+    {
+      "title": "Villas, not floors",
+      "text": "Each villa can carry its own chapter of one coherent collection."
+    },
+    {
+      "title": "Gardens as rooms",
+      "text": "More than forty rooms open onto gardens or terraces; the art can follow the planting."
+    },
+    {
+      "title": "A city of masters",
+      "text": "In Rome, contemporary art earns its place through story and craft."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Location",
+      "value": "The Gardens of Sallust, a few steps from Via Veneto, Rome"
+    },
+    {
+      "label": "The house",
+      "value": "Nineteenth-century villas, renovated as Mandarin Oriental's first hotel in Rome"
+    },
+    {
+      "label": "Scale",
+      "value": "108 rooms and suites, more than 40 with a private garden or terrace, as announced"
+    },
+    {
+      "label": "Team",
+      "value": "Owner Merope Asset Management; General Manager Mirko Cattini"
+    },
+    {
+      "label": "Expected opening",
+      "value": "2027, as announced (earlier announcements cited 2026)"
+    }
+  ],
+  "sources": [
+    "https://www.mandarinoriental.com/en/rome/",
+    "https://www.hospitalitynet.org/announcement/41011116/mandarin-oriental-to-open-an-urban-oasis-in-the-heart-of-rome",
+    "https://www.hospitalitynet.org/appointment/79032433/mirko-cattini",
+    "https://www.businesstraveller.com/business-travel/2024/05/20/mandarin-oriental-to-open-first-rome-property/",
+    "https://en.ilsole24ore.com/art/rome-villini-sallustiani-opens-luxury-hotel-mandarin-oriental-AFZdPM2D"
+  ],
+  "concept": {
+    "title": "The Grand Tour",
+    "subtitle": "Dutch light, returned to the gardens of Rome",
+    "art": "ART_AMSTERDAM",
+    "statement": "The Grand Tour follows the path Dutch painters took to Rome in search of light, and reverses it. Signature works at the arrival carry golden Dutch light into the villas; the garden suites hold a collection of originals inspired by Dutch flower painting; the rooms share a numbered series in ivory, gold and Delft blue; and a Living Painting follows the light over the gardens from morning to evening.",
+    "pillars": [
+      {
+        "title": "A journey in light",
+        "text": "Golden Dutch light, read through the warmth of Rome."
+      },
+      {
+        "title": "One collection, many villas",
+        "text": "Each villa a chapter; one palette and one numbered series throughout."
+      },
+      {
+        "title": "Garden and interior",
+        "text": "Flower works for the garden suites, calm horizons for the rooms."
+      }
+    ]
+  },
+  "collection": [
+    {
+      "art": "ART_AMSTERDAM",
+      "role": "Arrival · Signature",
+      "text": "Golden-hour light over Dutch façades: the point of departure for The Grand Tour."
+    },
+    {
+      "art": "ART_TULIP",
+      "role": "Garden suites",
+      "text": "Luminous tulips on deep night: Dutch flower painting, reimagined for rooms that open onto gardens."
+    },
+    {
+      "art": "ART_WINDMILL",
+      "role": "Rooms & suites",
+      "text": "A quiet Dutch horizon at dusk, the starting point for the numbered room series."
+    },
+    {
+      "art": "ART_HOURGLASS",
+      "role": "Spa",
+      "text": "Light gathering and falling: a contemplative large-format original for the wellness spaces."
+    }
+  ],
+  "bespoke": [
+    {
+      "title": "The Gardens of Sallust in Dutch Light",
+      "text": "A bespoke signature work of the villas and their gardens, rendered in Gallery Dutch Art's palette of ivory, gold and Delft blue."
+    },
+    {
+      "title": "The Garden Suite Collection",
+      "text": "Curated originals for the rooms and suites with a private garden or terrace, each with a certificate of authenticity."
+    }
+  ],
+  "scenes": [
+    {
+      "scene": "lobby",
+      "art": "ART_AMSTERDAM",
+      "caption": "Arrival — signature work, large format"
+    },
+    {
+      "scene": "room",
+      "art": "ART_TULIP",
+      "caption": "Garden suite — indicative of the suite collection"
+    }
+  ],
+  "placements": [
+    {
+      "space": "Arrival",
+      "proposal": "Golden Hour — Amsterdam, large format, with The Gardens of Sallust in Dutch Light"
+    },
+    {
+      "space": "Restaurants & bars",
+      "proposal": "A Living Painting that follows the light over the gardens"
+    },
+    {
+      "space": "Spa",
+      "proposal": "The Hourglass of Light"
+    },
+    {
+      "space": "Garden suites",
+      "proposal": "The Garden Suite Collection of originals"
+    },
+    {
+      "space": "Rooms & suites",
+      "proposal": "A numbered room series"
+    }
+  ],
+  "tiers": [
+    {
+      "name": "Signature",
+      "scope": [
+        "Golden Hour — Amsterdam, large-format original for the arrival",
+        "The Gardens of Sallust in Dutch Light, a bespoke signature work",
+        "Curation, framing advice and installation plan"
+      ],
+      "priceHead": "Originals from €1,250",
+      "priceNote": "Bespoke commission quoted after a briefing."
+    },
+    {
+      "name": "Gardens & Spaces",
+      "scope": [
+        "Everything in Signature",
+        "The Garden Suite Collection of originals",
+        "A Living Painting for the restaurants or bars (annual licence)",
+        "The Hourglass of Light for the spa"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "Scope and formats agreed with your design team."
+    },
+    {
+      "name": "The Grand Tour — complete",
+      "scope": [
+        "Everything in Gardens & Spaces",
+        "A numbered room series across rooms and suites",
+        "Certificates of authenticity for every work",
+        "Optional signed guest editions for retail"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "The complete collection, planned around your opening."
+    }
+  ],
+  "nextStep": "We would welcome the chance to walk you through The Grand Tour and adapt it to your brief, the interiors and your opening timeline. The concept is a starting point, not a fixed proposal.",
+  "email": {
+    "to": "Mirko Cattini, General Manager (named in Mandarin Oriental's announcement): via LinkedIn, or the Rome page on mandarinoriental.com; alternatively owner Merope Asset Management",
+    "subject": "The Grand Tour: an art concept for Mandarin Oriental, Rome",
+    "body": [
+      "Dear Mr Cattini,",
+      "Congratulations on your appointment and on bringing Mandarin Oriental to Rome.",
+      "I'm Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by the villas in the Gardens of Sallust, we prepared a short concept, \"The Grand Tour\": golden Dutch light for the arrival, a collection of originals for the garden suites, a numbered room series and a Living Painting that follows the light over the gardens.",
+      "You can view the seven-page concept here:\n{{PDF_LINK}}\n\nIt is unsolicited and only a starting point; we would adapt it entirely to your brief and to the interiors.",
+      "Would you be open to a twenty-minute conversation in the coming weeks?",
+      "Warm regards,\nMariska Beenen\nGallery Dutch Art · Amsterdam\ngallerydutchart@gmail.com · www.gallerydutchart.nl",
+      "If this isn't relevant, simply reply \"no\" and I won't follow up."
+    ]
+  }
+}

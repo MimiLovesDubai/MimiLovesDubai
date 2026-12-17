@@ -1,0 +1,188 @@
+{
+  "slug": "the-alba-dubai",
+  "pdfUrl": "",
+  "hotel": "The Alba, Dorchester Collection, Dubai",
+  "shortName": "The Alba",
+  "date": "December 2026",
+  "heroArt": "ART_DELFT",
+  "coverTag": "A concept for a new resort on Palm Jumeirah: Dutch light at first light, in a collection that flows with the architecture.",
+  "headline": "Architecture of flowing lines deserves art that flows with it.",
+  "opportunity": "The Alba brings Dorchester Collection's second Dubai hotel to the Eastern Crescent of Palm Jumeirah: 95 rooms and suites with a spa and branded residences, designed by Zaha Hadid Architects with interiors by Gilles & Boissier. Architecture of flowing lines calls for art that does more than hang on a wall: a collection that follows the curves, the water and the changing light. We propose one built on light at its most beautiful moment, the first light of morning, read through the tradition of Dutch painting.",
+  "reading": [
+    {
+      "title": "Curves and flow",
+      "text": "Flowing architecture invites works that move with it, rather than frame it."
+    },
+    {
+      "title": "An intimate resort",
+      "text": "95 rooms and suites: every piece is seen up close and lived with."
+    },
+    {
+      "title": "Hotel and residences",
+      "text": "Guests and owners need a permanent core and pieces worth collecting."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Location",
+      "value": "Eastern Crescent, Palm Jumeirah, Dubai"
+    },
+    {
+      "label": "Brand",
+      "value": "Dorchester Collection's second hotel in Dubai, after The Lana"
+    },
+    {
+      "label": "Scale",
+      "value": "95 rooms and suites, a spa and branded residences, as announced"
+    },
+    {
+      "label": "Team",
+      "value": "Architecture by Zaha Hadid Architects; interiors by Gilles & Boissier; developer OMNIYAT"
+    },
+    {
+      "label": "Expected opening",
+      "value": "2028, as announced"
+    }
+  ],
+  "sources": [
+    "https://www.dorchestercollection.com/dubai/the-alba",
+    "https://dorchestercollection.com/media/bgonw2j2/second-dubai-hotel-and-residences-set-to-open-in-2028.pdf",
+    "https://hospitalitydesign.com/news/hotels-resorts/the-alba-monaco-yacht-club-dubai",
+    "https://whatson.ae/2024/09/the-alba-dubai-is-getting-a-second-dorchester-hotel/",
+    "https://domusweb.it/en/architecture/gallery/2024/10/15/zaha-hadid-the-alba-resort-luxury.html"
+  ],
+  "concept": {
+    "title": "First Light",
+    "subtitle": "Dutch light at dawn, for Palm Jumeirah",
+    "art": "ART_AMSTERDAM",
+    "statement": "Alba is the Latin word for dawn, and First Light takes it literally. Flowing signature works at the arrival follow the lines of the architecture; the lounge and bar carry light breaking into colour; the spa holds still reflections on water; the rooms share a numbered series in ivory, gold and cobalt; and a Living Painting moves from dawn to dusk. Selected works can be offered to residence owners as limited editions with a certificate of authenticity.",
+    "pillars": [
+      {
+        "title": "Light as the subject",
+        "text": "Every piece is about light: at dawn, on water, in colour."
+      },
+      {
+        "title": "Art that flows",
+        "text": "Works chosen and placed to follow the curves of the architecture."
+      },
+      {
+        "title": "Collectable, with provenance",
+        "text": "Numbered works with certificates of authenticity; limited editions for owners."
+      }
+    ]
+  },
+  "collection": [
+    {
+      "art": "ART_DELFT",
+      "role": "Arrival · Signature",
+      "text": "A flowing field of cobalt that echoes the curves of the architecture."
+    },
+    {
+      "art": "ART_PRISM",
+      "role": "Lounge & bar",
+      "text": "Light breaking into spectrum over Dutch silhouettes: colour for the evening."
+    },
+    {
+      "art": "ART_CANAL",
+      "role": "Spa",
+      "text": "Mirrored façades on still water: calm reflections for the wellness spaces."
+    },
+    {
+      "art": "ART_AMSTERDAM",
+      "role": "Living Painting",
+      "text": "Golden light as a slow-moving digital work that follows the day from dawn to dusk."
+    }
+  ],
+  "bespoke": [
+    {
+      "title": "The Crescent at First Light",
+      "text": "A bespoke signature work of the Eastern Crescent at dawn, rendered in Gallery Dutch Art's palette of ivory, gold and cobalt."
+    },
+    {
+      "title": "The Owners' Edition",
+      "text": "A limited edition of works for residence owners, each with a certificate of authenticity."
+    }
+  ],
+  "scenes": [
+    {
+      "scene": "lobby",
+      "art": "ART_DELFT",
+      "caption": "Arrival — signature work, large format"
+    },
+    {
+      "scene": "room",
+      "art": "ART_CANAL",
+      "caption": "Suite — indicative of the room series"
+    }
+  ],
+  "placements": [
+    {
+      "space": "Arrival",
+      "proposal": "Delft Flow, large format, with The Crescent at First Light"
+    },
+    {
+      "space": "Lounge & bar",
+      "proposal": "Prism of Provenance"
+    },
+    {
+      "space": "Spa",
+      "proposal": "Canal Reflections — Delft"
+    },
+    {
+      "space": "Residences",
+      "proposal": "The Owners' Edition"
+    },
+    {
+      "space": "Rooms & suites",
+      "proposal": "A numbered room series"
+    }
+  ],
+  "tiers": [
+    {
+      "name": "Signature",
+      "scope": [
+        "Delft Flow, large-format original for the arrival",
+        "The Crescent at First Light, a bespoke signature work",
+        "Curation, framing advice and installation plan"
+      ],
+      "priceHead": "Originals from €1,250",
+      "priceNote": "Bespoke commission quoted after a briefing."
+    },
+    {
+      "name": "Public Spaces",
+      "scope": [
+        "Everything in Signature",
+        "Originals for the lounge, bar and spa",
+        "A Living Painting for one screen (annual licence)",
+        "Art for the residences' common spaces"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "Scope and formats agreed with your design team."
+    },
+    {
+      "name": "First Light — complete",
+      "scope": [
+        "Everything in Public Spaces",
+        "A numbered room series across rooms and suites",
+        "Certificates of authenticity for every work",
+        "The Owners' Edition"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "The complete collection, planned around your opening."
+    }
+  ],
+  "nextStep": "We would welcome the chance to walk you through First Light and adapt it to your brief, the interiors by Gilles & Boissier and your opening timeline. The concept is a starting point, not a fixed proposal.",
+  "email": {
+    "to": "The pre-opening team via Dorchester Collection (dorchestercollection.com); or developer OMNIYAT via omniyat.com or LinkedIn",
+    "subject": "First Light: an art concept for The Alba, Dorchester Collection, Dubai",
+    "body": [
+      "Dear Dorchester Collection team,",
+      "Congratulations on The Alba, Dorchester Collection's second hotel in Dubai.",
+      "I'm Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by The Alba's flowing architecture on Palm Jumeirah, we prepared a short concept, \"First Light\": flowing signature works for the arrival, luminous originals for the lounge, bar and spa, a numbered room series and a Living Painting that moves from dawn to dusk.",
+      "You can view the seven-page concept here:\n{{PDF_LINK}}\n\nIt is unsolicited and only a starting point; we would adapt it entirely to your brief and to the interiors.",
+      "Would you be open to a twenty-minute conversation in the coming weeks?",
+      "Warm regards,\nMariska Beenen\nGallery Dutch Art · Amsterdam\ngallerydutchart@gmail.com · www.gallerydutchart.nl",
+      "If this isn't relevant, simply reply \"no\" and I won't follow up."
+    ]
+  }
+}
