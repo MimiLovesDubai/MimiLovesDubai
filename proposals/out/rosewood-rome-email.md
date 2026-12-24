@@ -4,7 +4,7 @@
 
 **Verzenden vanaf:** gallerydutchart@gmail.com (nooit vanaf een persoonlijk adres)
 
-**PDF-link:** nog niet geüpload
+**PDF-link:** https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_c6b40f7b0edf4378804ed082420a6480.pdf
 
 **Onderwerp:** Two Golden Ages: an art concept for Rosewood Rome
 
@@ -17,7 +17,7 @@ Congratulations on bringing Rosewood to Rome, and to Via Veneto.
 I'm Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by the transformation of the former Banca Nazionale del Lavoro headquarters, we prepared a short concept, "Two Golden Ages": signature works for the arrival, a Living Painting for the rooftop, luminous originals for the bar and a numbered room series, bringing the light of the Dutch Golden Age to the street of La Dolce Vita.
 
 You can view the seven-page concept here:
-[link volgt]
+https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_c6b40f7b0edf4378804ed082420a6480.pdf
 
 It is unsolicited and only a starting point; we would adapt it entirely to your brief and to the interiors.
 

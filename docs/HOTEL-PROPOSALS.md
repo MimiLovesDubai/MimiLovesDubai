@@ -16,6 +16,8 @@ pagina's (A4 liggend, huisstijl Obsidian & Champagne) plus een begeleidende e-ma
 | Baccarat Hotel & Residences Dubai (Downtown) | Crystal Light | 2027 (eerder 2026 genoemd) | `proposals/out/baccarat-hotel-dubai.*` |
 | Mandarin Oriental, Rome (Gardens of Sallust) | The Grand Tour | 2027 (eerder 2026 genoemd) | `proposals/out/mandarin-oriental-rome.*` |
 | The Alba, Dorchester Collection (Dubai, Palm Jumeirah) | First Light | 2028 | `proposals/out/the-alba-dubai.*` |
+| Six Senses Milan (Brera) | Slow Light | zomer 2027 (eerder 2025/eind 2026 genoemd) | `proposals/out/six-senses-milan.*` |
+| Rosewood Rome (Via Veneto) | Two Golden Ages | 2027 (eerder 2023/2026 genoemd) | `proposals/out/rosewood-rome.*` |
 
 Per hotel: `<slug>.pdf` (het voorstel) en `<slug>-email.md` (aan wie, onderwerp, tekst, bronnen).
 

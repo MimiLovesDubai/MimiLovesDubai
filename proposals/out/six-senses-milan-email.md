@@ -4,7 +4,7 @@
 
 **Verzenden vanaf:** gallerydutchart@gmail.com (nooit vanaf een persoonlijk adres)
 
-**PDF-link:** nog niet geüpload
+**PDF-link:** https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_cfc6d014c04d43078f9a741fab48a917.pdf
 
 **Onderwerp:** Slow Light: an art concept for Six Senses Milan
 
@@ -17,7 +17,7 @@ Congratulations on leading the opening of Six Senses Milan.
 I'm Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by the hotel's home in the Brera quarter, we prepared a short concept, "Slow Light": calm signature works for the arrival, still-water reflections for the spa, a numbered room series and luminous flower works for the evening, all drawn from the quiet light of Dutch painting.
 
 You can view the seven-page concept here:
-[link volgt]
+https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_cfc6d014c04d43078f9a741fab48a917.pdf
 
 It is unsolicited and only a starting point; we would adapt it entirely to your brief and to the interiors.
 
