@@ -1,0 +1,188 @@
+{
+  "slug": "six-senses-milan",
+  "pdfUrl": "",
+  "hotel": "Six Senses Milan",
+  "shortName": "Six Senses Milan",
+  "date": "December 2026",
+  "heroArt": "ART_WINDMILL",
+  "coverTag": "A concept for a wellness house in the Brera quarter: the calm light of Dutch painting, for a hotel built around wellbeing.",
+  "headline": "A house of wellbeing in an art quarter deserves art that slows the eye.",
+  "opportunity": "Six Senses brings its first Milan hotel to Via Brera 19, in the heart of the Brera quarter and opposite the Pinacoteca di Brera: 68 rooms, 15 of them suites, and a spa with a 15-metre indoor pool, thermal facilities, a gym and a yoga studio. In a neighbourhood defined by art, and a brand defined by wellbeing, the collection should do both: hold its own near great painting, and help guests slow down. We propose one built on the calmest tradition we know, the quiet light of Dutch painting.",
+  "reading": [
+    {
+      "title": "Art next door",
+      "text": "With the Pinacoteca across the street, the collection should feel curated, not decorative."
+    },
+    {
+      "title": "Wellbeing first",
+      "text": "Calm palettes and slow subjects support the rhythm of a wellness hotel."
+    },
+    {
+      "title": "Intimate scale",
+      "text": "68 rooms: every piece is seen up close and lived with."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Location",
+      "value": "Via Brera 19, Brera quarter, Milan, opposite the Pinacoteca di Brera"
+    },
+    {
+      "label": "Brand",
+      "value": "Six Senses' first hotel in Milan"
+    },
+    {
+      "label": "Scale",
+      "value": "68 rooms, 15 of them suites; spa with a 15-metre indoor pool, thermal facilities, gym and yoga studio, as announced"
+    },
+    {
+      "label": "Team",
+      "value": "Owner Gruppo Statuto; Cluster General Manager André Buldini"
+    },
+    {
+      "label": "Expected opening",
+      "value": "Summer 2027, as currently listed by Six Senses (earlier announcements cited 2025 and late 2026)"
+    }
+  ],
+  "sources": [
+    "https://www.sixsenses.com/en/new-openings/milan/",
+    "https://www.sixsenses.com/en/corporate/media-center/press-releases/2024/lake-como-milan-announcement/",
+    "https://hospitalitydesign.com/news/hotels-resorts/six-senses-milan-italy/",
+    "https://www.hospitalitynet.org/appointment/79031115.html",
+    "https://hotelsmag.com/news/six-senses-announces-cluster-gm-for-six-senses-milan-and-six-senses-rome/"
+  ],
+  "concept": {
+    "title": "Slow Light",
+    "subtitle": "The calm of Dutch painting, for the Brera quarter",
+    "art": "ART_HOURGLASS",
+    "statement": "Slow Light borrows the stillness of Dutch painting: soft daylight, quiet horizons, still water. Signature works at the arrival set a calmer pace from the first step; the spa holds reflections on still water beside the pool; the rooms share a numbered series of quiet horizons in ivory, gold and Delft blue; and the restaurant and bar carry luminous flower works for the evening. A Living Painting can follow the day from morning light to dusk.",
+    "pillars": [
+      {
+        "title": "Calm by design",
+        "text": "Slow subjects and soft palettes that support rest and recovery."
+      },
+      {
+        "title": "Worthy of the neighbourhood",
+        "text": "Original works, numbered and certified, for a street of masters."
+      },
+      {
+        "title": "Light through the day",
+        "text": "A Living Painting that moves from morning light to dusk."
+      }
+    ]
+  },
+  "collection": [
+    {
+      "art": "ART_HOURGLASS",
+      "role": "Arrival · Signature",
+      "text": "Light gathering and falling: a contemplative statement that sets a slower pace."
+    },
+    {
+      "art": "ART_CANAL",
+      "role": "Spa & pool",
+      "text": "Mirrored façades on still water: calm reflections beside the pool."
+    },
+    {
+      "art": "ART_WINDMILL",
+      "role": "Rooms & suites",
+      "text": "A quiet Dutch horizon at dusk, the starting point for the numbered room series."
+    },
+    {
+      "art": "ART_TULIP",
+      "role": "Restaurant & bar",
+      "text": "Luminous tulips on deep night: Dutch flower painting for the evening."
+    }
+  ],
+  "bespoke": [
+    {
+      "title": "Brera in Slow Light",
+      "text": "A bespoke signature work of the Brera quarter, rendered in Gallery Dutch Art's palette of ivory, gold and Delft blue."
+    },
+    {
+      "title": "The Quiet Series",
+      "text": "A numbered room series of horizon and light studies, unified in palette and frame."
+    }
+  ],
+  "scenes": [
+    {
+      "scene": "lobby",
+      "art": "ART_HOURGLASS",
+      "caption": "Arrival — signature work, large format"
+    },
+    {
+      "scene": "room",
+      "art": "ART_WINDMILL",
+      "caption": "Guest room — indicative of the room series"
+    }
+  ],
+  "placements": [
+    {
+      "space": "Arrival",
+      "proposal": "The Hourglass of Light, large format"
+    },
+    {
+      "space": "Lounge",
+      "proposal": "Brera in Slow Light, bespoke"
+    },
+    {
+      "space": "Spa & pool",
+      "proposal": "Canal Reflections — Delft"
+    },
+    {
+      "space": "Restaurant & bar",
+      "proposal": "Tulipomania — Nocturne, or a Living Painting"
+    },
+    {
+      "space": "Rooms & suites",
+      "proposal": "The Quiet Series, numbered"
+    }
+  ],
+  "tiers": [
+    {
+      "name": "Signature",
+      "scope": [
+        "The Hourglass of Light, large-format original for the arrival",
+        "Brera in Slow Light, a bespoke signature work",
+        "Curation, framing advice and installation plan"
+      ],
+      "priceHead": "Originals from €1,250",
+      "priceNote": "Bespoke commission quoted after a briefing."
+    },
+    {
+      "name": "Wellbeing & Spaces",
+      "scope": [
+        "Everything in Signature",
+        "Canal Reflections — Delft for the spa",
+        "Originals for the restaurant and bar",
+        "A Living Painting for one screen (annual licence)"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "Scope and formats agreed with your design team."
+    },
+    {
+      "name": "Slow Light — complete",
+      "scope": [
+        "Everything in Wellbeing & Spaces",
+        "The Quiet Series across rooms and suites",
+        "Certificates of authenticity for every work",
+        "Optional signed guest editions for retail"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "The complete collection, planned around your opening."
+    }
+  ],
+  "nextStep": "We would welcome the chance to walk you through Slow Light and adapt it to your brief, the interiors and your opening timeline. The concept is a starting point, not a fixed proposal.",
+  "email": {
+    "to": "André Buldini, Cluster General Manager Six Senses Milan & Rome (named in Six Senses' announcement): via LinkedIn, or the Milan page on sixsenses.com; alternatively owner Gruppo Statuto",
+    "subject": "Slow Light: an art concept for Six Senses Milan",
+    "body": [
+      "Dear Mr Buldini,",
+      "Congratulations on leading the opening of Six Senses Milan.",
+      "I'm Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by the hotel's home in the Brera quarter, we prepared a short concept, \"Slow Light\": calm signature works for the arrival, still-water reflections for the spa, a numbered room series and luminous flower works for the evening, all drawn from the quiet light of Dutch painting.",
+      "You can view the seven-page concept here:\n{{PDF_LINK}}\n\nIt is unsolicited and only a starting point; we would adapt it entirely to your brief and to the interiors.",
+      "Would you be open to a twenty-minute conversation in the coming weeks?",
+      "Warm regards,\nMariska Beenen\nGallery Dutch Art · Amsterdam\ngallerydutchart@gmail.com · www.gallerydutchart.nl",
+      "If this isn't relevant, simply reply \"no\" and I won't follow up."
+    ]
+  }
+}

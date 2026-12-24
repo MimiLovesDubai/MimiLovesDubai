@@ -1,0 +1,188 @@
+{
+  "slug": "rosewood-rome",
+  "pdfUrl": "",
+  "hotel": "Rosewood Rome",
+  "shortName": "Rosewood Rome",
+  "date": "December 2026",
+  "heroArt": "ART_CANAL",
+  "coverTag": "A concept for a landmark on Via Veneto: the golden light of Dutch painting, for the street of La Dolce Vita.",
+  "headline": "A landmark on Via Veneto deserves art with a golden age of its own.",
+  "opportunity": "Rosewood Rome is transforming the former headquarters of Banca Nazionale del Lavoro on Via Veneto: three early-twentieth-century buildings spanning an entire block, the main one designed by architect Marcello Piacentini, with 147 rooms and suites. A street remembered for its golden era, and a house of historic grandeur, invite a collection with a golden age of its own. We propose one that brings two together: the luminous Dutch Golden Age and the glamour of Via Veneto.",
+  "reading": [
+    {
+      "title": "A historic block",
+      "text": "Three buildings, one house: a collection can tie them together."
+    },
+    {
+      "title": "A famous street",
+      "text": "Via Veneto carries a story; the art can add a chapter to it."
+    },
+    {
+      "title": "Grand spaces",
+      "text": "Arrival, rooftop and event spaces call for works with presence."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Location",
+      "value": "Via Veneto, Rome"
+    },
+    {
+      "label": "The house",
+      "value": "The former Banca Nazionale del Lavoro headquarters: three early-twentieth-century buildings, the main one by Marcello Piacentini"
+    },
+    {
+      "label": "Scale",
+      "value": "147 rooms and suites, as currently listed by Rosewood (earlier plans cited 157)"
+    },
+    {
+      "label": "Team",
+      "value": "Owner Antirion SGR; architecture by Jacobs; interiors by Bar Studio, as announced"
+    },
+    {
+      "label": "Expected opening",
+      "value": "2027, as currently listed by Rosewood (earlier announcements cited 2023 and 2026)"
+    }
+  ],
+  "sources": [
+    "https://www.rosewoodhotels.com/en/rome",
+    "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-rome-to-open-in-2026/",
+    "https://www.hospitalitynet.org/announcement/41005751.html",
+    "https://hoteldesigns.net/industry-news/rosewood-hotels-to-arrive-in-rome-in-2023/",
+    "https://www.rustourismnews.com/2026/09/23/new-hotels-in-rome/"
+  ],
+  "concept": {
+    "title": "Two Golden Ages",
+    "subtitle": "Dutch Golden Age light, for the street of La Dolce Vita",
+    "art": "ART_PRISM",
+    "statement": "Two Golden Ages brings together the luminous Dutch Golden Age and the glamour Via Veneto is remembered for. Signature works at the arrival break golden light into colour; a Living Painting brings golden hour to the rooftop; the bar carries luminous flower works on deep night; the rooms share a numbered series in ivory, gold and Delft blue; and a licensed pattern carries the collection into textiles and details.",
+    "pillars": [
+      {
+        "title": "Gold, in two senses",
+        "text": "The light of Dutch painting meets the golden era of Via Veneto."
+      },
+      {
+        "title": "One collection, three buildings",
+        "text": "A single palette and numbered series that ties the house together."
+      },
+      {
+        "title": "Beyond the frame",
+        "text": "A licensed pattern for textiles, menus and stationery."
+      }
+    ]
+  },
+  "collection": [
+    {
+      "art": "ART_PRISM",
+      "role": "Arrival · Signature",
+      "text": "Light breaking into spectrum over Dutch silhouettes: a confident first impression."
+    },
+    {
+      "art": "ART_AMSTERDAM",
+      "role": "Rooftop · Living Painting",
+      "text": "Golden-hour light as a slow-moving digital work for the rooftop and lounges."
+    },
+    {
+      "art": "ART_TULIP",
+      "role": "Bar · Evening",
+      "text": "Luminous tulips on deep night, made for the glamour of the evening."
+    },
+    {
+      "art": "ART_PATTERN",
+      "role": "Textiles & details",
+      "text": "A licensed pattern for cushions, menus or stationery, so the collection continues beyond the frame."
+    }
+  ],
+  "bespoke": [
+    {
+      "title": "Via Veneto in Gold",
+      "text": "A bespoke signature work of Via Veneto, rendered in Gallery Dutch Art's palette of gold, ivory and Delft blue."
+    },
+    {
+      "title": "The Ballroom Commission",
+      "text": "A large-format commission for the ballroom or event spaces, planned with your design team."
+    }
+  ],
+  "scenes": [
+    {
+      "scene": "lobby",
+      "art": "ART_PRISM",
+      "caption": "Arrival — signature work, large format"
+    },
+    {
+      "scene": "room",
+      "art": "ART_CANAL",
+      "caption": "Suite — indicative of the room series"
+    }
+  ],
+  "placements": [
+    {
+      "space": "Arrival",
+      "proposal": "Prism of Provenance, large format, with Via Veneto in Gold"
+    },
+    {
+      "space": "Rooftop & lounges",
+      "proposal": "Golden Hour Living Paintings"
+    },
+    {
+      "space": "Bar",
+      "proposal": "Tulipomania — Nocturne"
+    },
+    {
+      "space": "Ballroom & events",
+      "proposal": "The Ballroom Commission"
+    },
+    {
+      "space": "Rooms & suites",
+      "proposal": "A numbered room series"
+    }
+  ],
+  "tiers": [
+    {
+      "name": "Signature",
+      "scope": [
+        "Prism of Provenance, large-format original for the arrival",
+        "Via Veneto in Gold, a bespoke signature work",
+        "Curation, framing advice and installation plan"
+      ],
+      "priceHead": "Originals from €1,250",
+      "priceNote": "Bespoke commission quoted after a briefing."
+    },
+    {
+      "name": "Public Spaces",
+      "scope": [
+        "Everything in Signature",
+        "A Living Painting for the rooftop or lounges (annual licence)",
+        "Originals for the bar",
+        "Dutch Heritage Pattern licence for textiles or stationery"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "Scope and formats agreed with your design team."
+    },
+    {
+      "name": "Two Golden Ages — complete",
+      "scope": [
+        "Everything in Public Spaces",
+        "A numbered room series across rooms and suites",
+        "The Ballroom Commission",
+        "Certificates of authenticity for every work"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "The complete collection, planned around your opening."
+    }
+  ],
+  "nextStep": "We would welcome the chance to walk you through Two Golden Ages and adapt it to your brief, the interiors and your opening timeline. The concept is a starting point, not a fixed proposal.",
+  "email": {
+    "to": "The Rosewood Rome team via the official contact page (rosewoodhotels.com/en/rome/contact-us); alternatively owner Antirion SGR",
+    "subject": "Two Golden Ages: an art concept for Rosewood Rome",
+    "body": [
+      "Dear Rosewood Rome team,",
+      "Congratulations on bringing Rosewood to Rome, and to Via Veneto.",
+      "I'm Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by the transformation of the former Banca Nazionale del Lavoro headquarters, we prepared a short concept, \"Two Golden Ages\": signature works for the arrival, a Living Painting for the rooftop, luminous originals for the bar and a numbered room series, bringing the light of the Dutch Golden Age to the street of La Dolce Vita.",
+      "You can view the seven-page concept here:\n{{PDF_LINK}}\n\nIt is unsolicited and only a starting point; we would adapt it entirely to your brief and to the interiors.",
+      "Would you be open to a twenty-minute conversation in the coming weeks?",
+      "Warm regards,\nMariska Beenen\nGallery Dutch Art · Amsterdam\ngallerydutchart@gmail.com · www.gallerydutchart.nl",
+      "If this isn't relevant, simply reply \"no\" and I won't follow up."
+    ]
+  }
+}
