@@ -18,6 +18,8 @@ pagina's (A4 liggend, huisstijl Obsidian & Champagne) plus een begeleidende e-ma
 | The Alba, Dorchester Collection (Dubai, Palm Jumeirah) | First Light | 2028 | `proposals/out/the-alba-dubai.*` |
 | Six Senses Milan (Brera) | Slow Light | zomer 2027 (eerder 2025/eind 2026 genoemd) | `proposals/out/six-senses-milan.*` |
 | Rosewood Rome (Via Veneto) | Two Golden Ages | 2027 (eerder 2023/2026 genoemd) | `proposals/out/rosewood-rome.*` |
+| Four Seasons Hotel Copenhagen (Laksegade) | Harbour Light | 2028 | `proposals/out/four-seasons-copenhagen.*` |
+| Six Senses Loire Valley (Les Bordes) | Still Waters | Q3 2027 (eerder 2022/2026 genoemd) | `proposals/out/six-senses-loire-valley.*` |
 
 Per hotel: `<slug>.pdf` (het voorstel) en `<slug>-email.md` (aan wie, onderwerp, tekst, bronnen).
 

@@ -4,7 +4,7 @@
 
 **Verzenden vanaf:** gallerydutchart@gmail.com (nooit vanaf een persoonlijk adres)
 
-**PDF-link:** nog niet geüpload
+**PDF-link:** https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_448d410e675041c8b8c8af4412e75855.pdf
 
 **Onderwerp:** Still Waters: an art concept for Six Senses Loire Valley
 
@@ -17,7 +17,7 @@ Congratulations on bringing Six Senses to the Loire Valley.
 I'm Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by the château and its lakes at Les Bordes, we prepared a short concept, "Still Waters": a luminous signature work for the arrival, calm reflections for the spa, a numbered series for the suites and lodges and luminous flower works for the evening, all drawn from the Dutch landscape tradition.
 
 You can view the seven-page concept here:
-[link volgt]
+https://3ae99428-3e18-4c94-b6c6-2d8add59bbf8.usrfiles.com/ugd/d8a765_448d410e675041c8b8c8af4412e75855.pdf
 
 It is unsolicited and only a starting point; we would adapt it entirely to your brief and to the interiors.
 
