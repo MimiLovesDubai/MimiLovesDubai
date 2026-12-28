@@ -1,0 +1,186 @@
+{
+  "slug": "four-seasons-copenhagen",
+  "pdfUrl": "",
+  "hotel": "Four Seasons Hotel Copenhagen",
+  "shortName": "Four Seasons Copenhagen",
+  "date": "December 2026",
+  "heroArt": "ART_CANAL",
+  "coverTag": "A concept for a historic quarter by Kongens Nytorv: the light of Amsterdam's canals, for the harbour city of Copenhagen.",
+  "headline": "Two harbour cities, one quality of light.",
+  "opportunity": "Four Seasons is coming to Scandinavia for the first time, in Copenhagen's historic Laksegade Quarter, steps from Kongens Nytorv: more than 100 rooms in a collection of historic buildings, including part of the former Danske Bank headquarters, to be restored with their protected interiors. Amsterdam and Copenhagen share more than canals and harbours; both cities know the soft, reflected light of the north. We propose a collection built on that shared light, in a contemporary Dutch palette that sits quietly alongside restored historic interiors.",
+  "reading": [
+    {
+      "title": "Heritage interiors",
+      "text": "Protected interiors call for art that complements rather than competes."
+    },
+    {
+      "title": "Harbour cities",
+      "text": "Canals and harbour light link Amsterdam and Copenhagen."
+    },
+    {
+      "title": "A first for the brand",
+      "text": "Four Seasons' first Nordic hotel deserves a recognisable signature."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Location",
+      "value": "Laksegade Quarter, steps from Kongens Nytorv, Copenhagen"
+    },
+    {
+      "label": "Brand",
+      "value": "Four Seasons' first hotel in Scandinavia"
+    },
+    {
+      "label": "Scale",
+      "value": "More than 100 rooms in restored historic buildings, including part of the former Danske Bank headquarters, as announced"
+    },
+    {
+      "label": "Team",
+      "value": "Developer Thylander A/S with KanAm Grund Group"
+    },
+    {
+      "label": "Expected opening",
+      "value": "2028, as announced"
+    }
+  ],
+  "sources": [
+    "https://thylander.dk/articles/transformation-of-copenhagens-lakesgade-quarter-to-include-a-four-seasons-hotel/",
+    "https://falstaff.com/en/news/four-seasons-to-open-first-nordic-hotel-in-copenhagen",
+    "https://dontt.dk/?p=112156"
+  ],
+  "concept": {
+    "title": "Harbour Light",
+    "subtitle": "Amsterdam's canal light, for Copenhagen",
+    "art": "ART_HOURGLASS",
+    "statement": "Harbour Light connects two cities built on water. Signature works at the arrival bring the reflected light of Amsterdam's canals into the historic buildings; a flowing Delft series guides guests along stairs and corridors; the rooms share a numbered series in ivory, gold and Delft blue; and a Living Painting follows the northern light from morning to evening. A licensed pattern carries the collection into textiles and details.",
+    "pillars": [
+      {
+        "title": "Shared northern light",
+        "text": "Soft, reflected light, the common ground of two harbour cities."
+      },
+      {
+        "title": "Respect for heritage",
+        "text": "Contemporary works that sit quietly beside protected interiors."
+      },
+      {
+        "title": "One collection, many buildings",
+        "text": "A single palette and numbered series across the quarter."
+      }
+    ]
+  },
+  "collection": [
+    {
+      "art": "ART_CANAL",
+      "role": "Arrival · Signature",
+      "text": "Mirrored façades on still water: Amsterdam's half of Harbour Light."
+    },
+    {
+      "art": "ART_AMSTERDAM",
+      "role": "Living Painting",
+      "text": "Golden light as a slow-moving digital work that follows the day."
+    },
+    {
+      "art": "ART_DELFT",
+      "role": "Stairs & corridors",
+      "text": "A flowing field of cobalt that guides guests through the buildings."
+    },
+    {
+      "art": "ART_PATTERN",
+      "role": "Textiles & details",
+      "text": "A licensed pattern for cushions, menus or stationery, so the collection continues beyond the frame."
+    }
+  ],
+  "bespoke": [
+    {
+      "title": "Kongens Nytorv in Harbour Light",
+      "text": "A bespoke signature work of Kongens Nytorv and its surroundings, rendered in Gallery Dutch Art's palette of ivory, gold and Delft blue."
+    },
+    {
+      "title": "The Laksegade Series",
+      "text": "A numbered room series of harbour and light studies, unified in palette and frame."
+    }
+  ],
+  "scenes": [
+    {
+      "scene": "lobby",
+      "art": "ART_CANAL",
+      "caption": "Arrival — signature work, large format"
+    },
+    {
+      "scene": "room",
+      "art": "ART_DELFT",
+      "caption": "Guest room — indicative of the room series"
+    }
+  ],
+  "placements": [
+    {
+      "space": "Arrival",
+      "proposal": "Canal Reflections — Delft, large format, with Kongens Nytorv in Harbour Light"
+    },
+    {
+      "space": "Lounge & bar",
+      "proposal": "A Golden Hour Living Painting"
+    },
+    {
+      "space": "Stairs & corridors",
+      "proposal": "Delft Flow series"
+    },
+    {
+      "space": "Rooms & suites",
+      "proposal": "The Laksegade Series, numbered"
+    },
+    {
+      "space": "Details",
+      "proposal": "Dutch Heritage Pattern for textiles and stationery"
+    }
+  ],
+  "tiers": [
+    {
+      "name": "Signature",
+      "scope": [
+        "Canal Reflections — Delft, large-format original for the arrival",
+        "Kongens Nytorv in Harbour Light, a bespoke signature work",
+        "Curation, framing advice and installation plan"
+      ],
+      "priceHead": "Originals from €1,250",
+      "priceNote": "Bespoke commission quoted after a briefing."
+    },
+    {
+      "name": "Public Spaces",
+      "scope": [
+        "Everything in Signature",
+        "Delft Flow series for stairs and corridors",
+        "A Living Painting for the lounge or bar (annual licence)",
+        "Dutch Heritage Pattern licence for textiles or stationery"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "Scope and formats agreed with your design team."
+    },
+    {
+      "name": "Harbour Light — complete",
+      "scope": [
+        "Everything in Public Spaces",
+        "The Laksegade Series across rooms and suites",
+        "Certificates of authenticity for every work",
+        "Optional signed guest editions for retail"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "The complete collection, planned around your opening."
+    }
+  ],
+  "nextStep": "We would welcome the chance to walk you through Harbour Light and adapt it to your brief, the interiors and your opening timeline. The concept is a starting point, not a fixed proposal.",
+  "email": {
+    "to": "Bjarke Mikkelsen, CEO of developer Thylander A/S (quoted in the announcement): via LinkedIn or thylander.dk; alternatively the Four Seasons contact page",
+    "subject": "Harbour Light: an art concept for Four Seasons Hotel Copenhagen",
+    "body": [
+      "Dear Mr Mikkelsen,",
+      "Congratulations on bringing Four Seasons to Copenhagen and on the transformation of the Laksegade Quarter.",
+      "I'm Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by the quarter's historic buildings, we prepared a short concept, \"Harbour Light\": signature works for the arrival, a flowing series for stairs and corridors, a numbered room series and a Living Painting that follows the northern light, connecting the canal light of Amsterdam with Copenhagen.",
+      "You can view the seven-page concept here:\n{{PDF_LINK}}\n\nIt is unsolicited and only a starting point; we would adapt it entirely to your brief and to the interiors.",
+      "Would you be open to a twenty-minute conversation in the coming weeks?",
+      "Warm regards,\nMariska Beenen\nGallery Dutch Art · Amsterdam\ngallerydutchart@gmail.com · www.gallerydutchart.nl",
+      "If this isn't relevant, simply reply \"no\" and I won't follow up."
+    ]
+  }
+}

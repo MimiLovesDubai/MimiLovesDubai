@@ -1,0 +1,188 @@
+{
+  "slug": "six-senses-loire-valley",
+  "pdfUrl": "",
+  "hotel": "Six Senses Loire Valley",
+  "shortName": "Six Senses Loire Valley",
+  "date": "December 2026",
+  "heroArt": "ART_WINDMILL",
+  "coverTag": "A concept for a château among lakes: Dutch landscape light, for a retreat in the Loire Valley.",
+  "headline": "A château among lakes deserves art as calm as the water.",
+  "opportunity": "Six Senses Loire Valley brings the brand to the Les Bordes estate, about 90 minutes south of Paris: a beautifully preserved château surrounded by natural lakes and one of Europe's leading golf courses, with 52 accommodations in the main building and lodges, alongside private residences. A retreat defined by water, forest and wide skies is close kin to the Dutch landscape tradition. We propose a collection built on it: still water, low horizons and soft light, in a contemporary palette that suits both the château and the lodges.",
+  "reading": [
+    {
+      "title": "Château and lodges",
+      "text": "One collection that works in historic rooms and contemporary lodges alike."
+    },
+    {
+      "title": "Water and sky",
+      "text": "Lakes and open horizons, the natural subject for Dutch landscape light."
+    },
+    {
+      "title": "Guests and owners",
+      "text": "A permanent core for the hotel, and pieces worth collecting for residents."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Location",
+      "value": "Les Bordes estate, Loire Valley, about 90 minutes south of Paris"
+    },
+    {
+      "label": "The setting",
+      "value": "A preserved château among natural lakes, beside one of Europe's leading golf courses"
+    },
+    {
+      "label": "Scale",
+      "value": "52 accommodations in the main building and lodges, plus private residences, as listed by Six Senses"
+    },
+    {
+      "label": "Operator",
+      "value": "Six Senses Hotels Resorts Spas"
+    },
+    {
+      "label": "Expected opening",
+      "value": "Q3 2027, according to the most recent reporting (earlier targets cited 2022 and 2026)"
+    }
+  ],
+  "sources": [
+    "https://www.sixsenses.com/en/new-openings/loire-valley/",
+    "https://www.sixsenses.com/en/residences/loire-valley",
+    "https://hospitality-on.com/fr/ouverture/six-senses-prepare-cinq-ouvertures-en-2027-dont-une-dans-la-vallee-de-la-loire",
+    "https://www.hospitalitynet.org/announcement/41003251/six-senses-signs-loire-valley-resort-development-in-france",
+    "https://lesbordes.com/six-senses"
+  ],
+  "concept": {
+    "title": "Still Waters",
+    "subtitle": "Dutch landscape light, for a château among lakes",
+    "art": "ART_PRISM",
+    "statement": "Still Waters draws on the Dutch landscape tradition: low horizons, wide skies and light on still water. A signature work at the arrival breaks the light into colour; the spa holds calm reflections on water; the suites and lodges share a numbered series of quiet horizons in ivory, gold and Delft blue; and the restaurant and bar carry luminous flower works for the evening. Selected works can be offered to residence owners as limited editions with a certificate of authenticity.",
+    "pillars": [
+      {
+        "title": "Landscape as subject",
+        "text": "Water, horizon and sky, echoing the estate outside."
+      },
+      {
+        "title": "Calm by design",
+        "text": "Soft palettes that support rest and recovery."
+      },
+      {
+        "title": "Collectable, with provenance",
+        "text": "Numbered works with certificates of authenticity; limited editions for owners."
+      }
+    ]
+  },
+  "collection": [
+    {
+      "art": "ART_PRISM",
+      "role": "Arrival · Signature",
+      "text": "Light breaking into spectrum: a luminous first impression in the château."
+    },
+    {
+      "art": "ART_CANAL",
+      "role": "Spa",
+      "text": "Mirrored façades on still water: calm reflections for the wellness spaces."
+    },
+    {
+      "art": "ART_WINDMILL",
+      "role": "Suites & lodges",
+      "text": "A quiet Dutch horizon at dusk, the starting point for the numbered series."
+    },
+    {
+      "art": "ART_TULIP",
+      "role": "Restaurant & bar",
+      "text": "Luminous tulips on deep night: Dutch flower painting for the evening."
+    }
+  ],
+  "bespoke": [
+    {
+      "title": "The Château in Still Light",
+      "text": "A bespoke signature work of the château and its lakes, rendered in Gallery Dutch Art's palette of ivory, gold and Delft blue."
+    },
+    {
+      "title": "The Owners' Edition",
+      "text": "A limited edition of works for residence owners, each with a certificate of authenticity."
+    }
+  ],
+  "scenes": [
+    {
+      "scene": "lobby",
+      "art": "ART_PRISM",
+      "caption": "Arrival — signature work, large format"
+    },
+    {
+      "scene": "room",
+      "art": "ART_WINDMILL",
+      "caption": "Suite — indicative of the room series"
+    }
+  ],
+  "placements": [
+    {
+      "space": "Arrival",
+      "proposal": "Prism of Provenance, large format, with The Château in Still Light"
+    },
+    {
+      "space": "Spa",
+      "proposal": "Canal Reflections — Delft"
+    },
+    {
+      "space": "Restaurant & bar",
+      "proposal": "Tulipomania — Nocturne"
+    },
+    {
+      "space": "Residences",
+      "proposal": "The Owners' Edition"
+    },
+    {
+      "space": "Suites & lodges",
+      "proposal": "A numbered series of quiet horizons"
+    }
+  ],
+  "tiers": [
+    {
+      "name": "Signature",
+      "scope": [
+        "Prism of Provenance, large-format original for the arrival",
+        "The Château in Still Light, a bespoke signature work",
+        "Curation, framing advice and installation plan"
+      ],
+      "priceHead": "Originals from €1,250",
+      "priceNote": "Bespoke commission quoted after a briefing."
+    },
+    {
+      "name": "Public Spaces",
+      "scope": [
+        "Everything in Signature",
+        "Canal Reflections — Delft for the spa",
+        "Originals for the restaurant and bar",
+        "A Living Painting for one screen (annual licence)"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "Scope and formats agreed with your design team."
+    },
+    {
+      "name": "Still Waters — complete",
+      "scope": [
+        "Everything in Public Spaces",
+        "A numbered series across suites and lodges",
+        "Certificates of authenticity for every work",
+        "The Owners' Edition"
+      ],
+      "priceHead": "Quoted after a briefing",
+      "priceNote": "The complete collection, planned around your opening."
+    }
+  ],
+  "nextStep": "We would welcome the chance to walk you through Still Waters and adapt it to your brief, the interiors and your opening timeline. The concept is a starting point, not a fixed proposal.",
+  "email": {
+    "to": "The Six Senses Loire Valley pre-opening team via the Loire Valley page on sixsenses.com; alternatively the Les Bordes estate (lesbordes.com)",
+    "subject": "Still Waters: an art concept for Six Senses Loire Valley",
+    "body": [
+      "Dear Six Senses Loire Valley team,",
+      "Congratulations on bringing Six Senses to the Loire Valley.",
+      "I'm Mariska Beenen of Gallery Dutch Art, an Amsterdam studio creating bespoke art and collections for hospitality. Inspired by the château and its lakes at Les Bordes, we prepared a short concept, \"Still Waters\": a luminous signature work for the arrival, calm reflections for the spa, a numbered series for the suites and lodges and luminous flower works for the evening, all drawn from the Dutch landscape tradition.",
+      "You can view the seven-page concept here:\n{{PDF_LINK}}\n\nIt is unsolicited and only a starting point; we would adapt it entirely to your brief and to the interiors.",
+      "Would you be open to a twenty-minute conversation in the coming weeks?",
+      "Warm regards,\nMariska Beenen\nGallery Dutch Art · Amsterdam\ngallerydutchart@gmail.com · www.gallerydutchart.nl",
+      "If this isn't relevant, simply reply \"no\" and I won't follow up."
+    ]
+  }
+}
